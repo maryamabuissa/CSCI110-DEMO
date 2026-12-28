@@ -1,2 +1,0 @@
-# prints hello
-print("Hello")
